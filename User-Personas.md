@@ -7,6 +7,8 @@
   * Occupation: any occupation
   * Income: lower to middle incomes
   * Key personality/behavioral attributes: proactive about prioritizing mental health and/or cares about how noise negatively effects quality of life
+* **Problem**:
+  * The problem(s) this persona is seeking to solve:
 
 # Realtor
 * Realtors will use the SerenitySearch as a tool for marketing certain properties

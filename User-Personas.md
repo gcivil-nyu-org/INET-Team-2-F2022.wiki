@@ -2,7 +2,7 @@
 * Renters make up the most of SerenitySearch's users, and they are primarily using the search to find serene accommodations, and to ask questions on the topic of peaceful living in different NYC neighborhoods/zip codes.
 * This persona group may also be someone who us looking to purchase a home, although we cannot predict construction years (decades!) in advance
 * **Details**:
- * Age: early 20s - Late 30s 
+  * Age: early 20s - Late 30s 
  * Gender: all genders
 * * Occupation: any occupation
 * * Income: lower to middle incomes

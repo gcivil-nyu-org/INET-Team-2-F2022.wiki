@@ -3,10 +3,10 @@
 * This persona group may also be someone who us looking to purchase a home, although we cannot predict construction years (decades!) in advance
 * **Details**:
   * Age: early 20s - Late 30s 
- * Gender: all genders
-* * Occupation: any occupation
-* * Income: lower to middle incomes
-* * Key personality/behavioral attributes: proactive about prioritizing mental health and/or cares about how noise negatively effects quality of life
+  * Gender: all genders
+  * Occupation: any occupation
+  * Income: lower to middle incomes
+  * Key personality/behavioral attributes: proactive about prioritizing mental health and/or cares about how noise negatively effects quality of life
 
 # Realtor
 * Realtors will use the SerenitySearch as a tool for marketing certain properties

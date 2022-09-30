@@ -29,6 +29,7 @@
 * **Details**:
   * Age: 20s+
   * Gender: all genders
+  * Occupation: any occupation
   * Income: all incomes
   * Key personality/behavioral attributes: this persona cares about prioritizing their mental health and well-being through relaxing activities. They may know a lot about mental health and noise pollution, or they may know very little and have just taken their first step along their mental health journey.
 * **Problem(s)**:
@@ -37,6 +38,24 @@
 
 # Public Official
 * Public Officials can use SerenitySearch for targeting areas in need to development and attention (where do we need more parks? where do we experience lots of noise complaints?)
+* **Details**:
+  * Age: mid 20s+
+  * Gender: all genders
+  * Occupation: government/public servant/candidate for office
+  * Income: all incomes
+  * Key personality/behavioral attributes: this person is likely concerned with creating healthy communities within their district(s) and making sure that government funds and resources are allocated appropriately
+* **Problem(s)**:
+  * Where should the city divert funds towards creating peaceful and free spaces for New Yorkers? 
 
 # Developer/Business Owner
 * Business owners and developers may use SerenitySearch to find locations to either build new apartments/homes and/or establish a new business. Some developers may prefer to build new residences in peaceful areas, and some business may similarly want to target calm and serene areas for their storefront.
+* **Details**:
+  * Age: mid 20s+
+  * Gender: all genders
+  * Occupation: entrepreneur, real estate developer, investor 
+  * Income: middle to higher incomes
+  * Key personality/behavioral attributes: this persona is concerned with making money, and will be looking specifically to invest in real estate in peaceful areas where NYC residents would like to live
+* **Problem(s)**:
+  * Where should I build a new apartment building?
+  * Which areas in NYC are good investments from a real estate perspective?
+  * This persona may also be concerned with starting a new business in areas of the city which are experiencing residential growth/development

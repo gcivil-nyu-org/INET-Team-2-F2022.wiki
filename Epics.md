@@ -32,11 +32,17 @@ She uses SerenitySearch to search for apartments which will likely be relatively
 ***
 
 # Realtor
-## Epic: Finding the SerenityScore of their listings
-### Story: Enter a zip code/neighborhood
-### Story: Receive a single SerenityScore which corresponds to the score of their listing
+### Epic: Finding the SerenityScore of their listings
+
+Story: Enter a zip code/neighborhood
+
+Story: Receive a single SerenityScore which corresponds to the score of their listing
+
+***
 
 # Public Official
-## Epic: Finding areas within their jurisdiction/NYC with the lowest SerenityScore
-### Story: Enter the zip codes/neighborhoods within their jurisdiction
-### Story: Browse search results in order of least to most peaceful
+### Epic: Finding areas within their jurisdiction/NYC with the lowest SerenityScore
+
+Story: Enter the zip codes/neighborhoods within their jurisdiction
+
+Story: Browse search results in order of least to most peaceful

@@ -59,3 +59,5 @@
   * Where should I build a new apartment building?
   * Which areas in NYC are good investments from a real estate perspective?
   * This persona may also be concerned with starting a new business in areas of the city which are experiencing residential growth/development
+
+ 

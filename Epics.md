@@ -1,14 +1,24 @@
 # Renter
 ### Epic: Searching for a peaceful place to live
-Story: Enter desired noise level
+
+Story: Enter desired noise level 
+
 Story: Enter desired zip code/neighborhood
+
 Story: Enter intended date range of lease
+
 Story: Enter income/budget
+
 Story: Browse search results in order of most to least peaceful within a certain radius of the desired zip code
+
 ### Epic: Ask questions about living in certain areas in NYC
+
 Story: Register and create a user account
+
 Story: Navigate to a forum specific to their desired zip code/neighborhood(s)
+
 Story: Post questions within the forum(s)
+
 Story: Read, "Like," and respond to answers that other users post
 
 ***

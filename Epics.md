@@ -1,1 +1,9 @@
 # Renter
+
+Frances is in need of a new space to live, but she finds herself in a pickle! She has in the past experienced noisy construction ruining the ambiance and comfort of her home, especially after she transitioned to working from home during COVID-19. She also has found herself increasingly drained and struggles to focus on her work. Her therapist/friends/peers/mentors have recommended that she try taking better care of her mental health. She does not want to spend a ton of money on wellness treatments or exorbitant rent prices!
+
+Frances finds SerenitySearch in the hopes of solving at least one of her two main problems: finding a peaceful space to live and taking care of her mental health.
+
+She uses SerenitySearch to search for apartments which will likely be relatively quiet for the duration of her lease. She also uses SerenitySearch to find spaces for relaxation and meditation within the city. 
+
+# Realtor

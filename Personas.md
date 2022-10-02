@@ -1,4 +1,7 @@
-# Renter
+# User
+Users will interact with SerenitySearch in three primary ways: searching and browsing neighborhoods'/zipcodes' SerenityScores, submitting ratings of neighborhoods'/zipcodes' level of peace, and interacting with one another on a user forum. They also will have the opportunity to submit blog posts to the administrative team for review, and acceptable posts will be published to the SerenitySearch blog alongside blog posts made my administrators themselves. There are several distinct types of user personas, each one having distinct goals and therefore different ways of interacting with SerenitySearch. They are as follows:
+
+## Renter
 * Renters make up the most of SerenitySearch's users, and they are primarily using the search to find serene accommodations, and to ask questions on the topic of peaceful living in different NYC neighborhoods/zip codes.
 * This persona group may also be someone who us looking to purchase a home, although we cannot predict construction years (decades!) in advance
 * **Details**:
@@ -11,7 +14,7 @@
   * Find peaceful (quiet) accommodations within their budget 
   * Ask and respond to questions about serene living in NYC
 
-# Realtor
+## Realtor
 * Realtors will use the SerenitySearch as a tool for marketing certain properties
 * **Details**:
   * Age: mid 20s - 60s
@@ -24,7 +27,7 @@
   * Find buyers/renters who can afford their listings and who will sign a lease
   * Provide trustworthy and quality service to buyers/renters so that they will come back to the same realtor if/when they want to find a new place to live
 
-# Leisurely Visitors
+## Leisurely Visitors
 * These are people who either live in NYC or are visiting NYC and are looking for a peaceful spot in the city to spend a day/afternoon! 
 * **Details**:
   * Age: 20s+
@@ -36,7 +39,7 @@
   * Find a relaxing, quiet place to spend an afternoon in NYC
   * Learn and discuss healthy, peaceful living in NYC in general!
 
-# Public Official
+## Public Official
 * Public Officials can use SerenitySearch for targeting areas in need to development and attention (where do we need more parks? where do we experience lots of noise complaints?)
 * **Details**:
   * Age: mid 20s+
@@ -47,7 +50,7 @@
 * **Problem(s)**:
   * Where should the city divert funds towards creating peaceful and free spaces for New Yorkers? 
 
-# Developer/Business Owner
+## Developer/Business Owner
 * Business owners and developers may use SerenitySearch to find locations to either build new apartments/homes and/or establish a new business. Some developers may prefer to build new residences in peaceful areas, and some business may similarly want to target calm and serene areas for their storefront.
 * **Details**:
   * Age: mid 20s+
@@ -60,4 +63,5 @@
   * Which areas in NYC are good investments from a real estate perspective?
   * This persona may also be concerned with starting a new business in areas of the city which are experiencing residential growth/development
 
- 
+# Administrator
+The other primary type of user is the Administrator.

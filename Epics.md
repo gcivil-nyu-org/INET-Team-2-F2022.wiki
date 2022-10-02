@@ -11,6 +11,8 @@ Story: Enter income/budget
 
 Story: Browse search results in order of most to least peaceful within a certain radius of the desired zip code
 
+Story: Each neighborhood/zip displays the overall SerenityScore, and individual components (noise level, wildlife density, no. of parks properties, construction within the area)
+
 ### Epic: Ask questions about living in certain areas in NYC
 
 Story: Register and create a user account
@@ -20,6 +22,18 @@ Story: Navigate to a forum specific to their desired zip code/neighborhood(s)
 Story: Post questions within the forum(s)
 
 Story: Read, "Like," and respond to answers that other users post
+
+### Epic: Leave a rating on a zipcode/neighborhood's serenity
+
+Story: Login or register as a user
+
+Story: Navigate to a zip code/neighborhood's dedicated page 
+
+Story: Input a rating (number) indicating what they believe the serenity score should be
+
+Story: The inputted rating is averaged with other users' inputs
+
+Story: The SerenityScore's user rating is updated to display this new average
 
 ***
 
@@ -38,6 +52,8 @@ Story: Enter a zip code/neighborhood
 
 Story: Receive a single SerenityScore which corresponds to the score of their listing
 
+Story: In addition to the overall SerenityScore, search results also show individual components (noise level, wildlife density, no. of parks properties, construction within the area)
+
 ***
 
 # Public Official
@@ -46,3 +62,28 @@ Story: Receive a single SerenityScore which corresponds to the score of their li
 Story: Enter the zip codes/neighborhoods within their jurisdiction
 
 Story: Browse search results in order of least to most peaceful
+
+Story: In addition to the overall SerenityScore, search results also show individual components (noise level, wildlife density, no. of parks properties, construction within the area)
+
+***
+
+# Leisurely Visitors
+### Epic: Searching for a relaxing place to spend a day or afternoon
+
+Story: Enter desired noise level 
+
+Story: Enter desired zip code/neighborhood
+
+Story: Browse search results in order of most to least peaceful within a certain radius of the desired zip code
+
+Story: In addition to the overall SerenityScore, search results also show individual components (noise level, wildlife density, no. of parks properties, construction within the area)
+
+### Epic: Ask a question about peaceful activities/places to go in NYC
+
+Story: Register and create a user account
+
+Story: Navigate to a forum specific to their desired zip code/neighborhood(s) OR a general forum
+
+Story: Post questions within the forum(s)
+
+Story: Read, "Like," and respond to answers that other users post

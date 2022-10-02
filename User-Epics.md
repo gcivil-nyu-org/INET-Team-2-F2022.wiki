@@ -1,4 +1,21 @@
+# All User Personas
+
+### Epic: Register and Login
+
+Story: Register an account with a username, password, and email address
+
+Story: Have the option to provide proof of address/residency for further verification
+
+Story: Login to my account with my chosen username and password
+
+Story: Use my email to reset my password in case I forget it
+
+Story: Create and edit my own user profile
+
+***
+
 # Renter
+
 ### Epic: Searching for a peaceful place to live
 
 Story: Enter desired noise level 

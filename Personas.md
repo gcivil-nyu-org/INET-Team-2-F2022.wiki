@@ -64,4 +64,4 @@ Users will interact with SerenitySearch in three primary ways: searching and bro
   * This persona may also be concerned with starting a new business in areas of the city which are experiencing residential growth/development
 
 # Administrator
-The other primary type of user is the Administrator.
+The other primary type of user is the Administrator. SerenitySearch administrators are concerned with: user management; user authentication; and moderating forum posts. Administrators are SerenitySearch staff/team members and are entirely distinct from Users, however both users and Administrators may post to the SerenitySearch blog - the difference being that user blog posts much first be approved by administrators before they are posted. Administrators may also post links to external articles on the blog, but users cannot.

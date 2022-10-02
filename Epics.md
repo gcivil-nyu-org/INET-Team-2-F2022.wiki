@@ -1,4 +1,7 @@
-# All User Personas
+# User Epics
+***
+
+## All Users
 
 ### Epic: Register and Login
 
@@ -14,7 +17,7 @@ Story: Create and edit my own user profile
 
 ***
 
-# Renter
+## Renter
 
 ### Epic: Searching for a peaceful place to live
 
@@ -62,7 +65,7 @@ She uses SerenitySearch to search for apartments which will likely be relatively
 
 ***
 
-# Realtor
+## Realtor
 ### Epic: Finding the SerenityScore of their listings
 
 Story: Enter a zip code/neighborhood
@@ -73,7 +76,7 @@ Story: In addition to the overall SerenityScore, search results also show indivi
 
 ***
 
-# Public Official
+## Public Official
 ### Epic: Finding areas within their jurisdiction/NYC with the lowest SerenityScore
 
 Story: Enter the zip codes/neighborhoods within their jurisdiction
@@ -84,7 +87,8 @@ Story: In addition to the overall SerenityScore, search results also show indivi
 
 ***
 
-# Leisurely Visitors
+## Leisurely Visitors
+
 ### Epic: Searching for a relaxing place to spend a day or afternoon
 
 Story: Enter desired noise level 
@@ -104,3 +108,7 @@ Story: Navigate to a forum specific to their desired zip code/neighborhood(s) OR
 Story: Post questions within the forum(s)
 
 Story: Read, "Like," and respond to answers that other users post
+
+***
+
+# Administrator Epics

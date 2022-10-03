@@ -5,55 +5,49 @@
 
 ### Epic: Register and Login
 
-Story: Register an account with a username, password, and email address
+Story: As a general user, I want to register an account with a username, password, and email address, so that I can login and maintain my account details.
 
-Story: Have the option to provide proof of address/residency for further verification
+Story: As a general user, I want to have the option to provide proof of address/residency for further verification so that I can contribute as a verified user.
 
-Story: Login to my account with my chosen username and password
+Story: As a general user, I want to login to my account with my chosen username and password
 
-Story: Use my email to reset my password in case I forget it
+Story: As a general user I want to use my email to reset my password in case I forget it so that I can keep my original account.
 
-Story: Create and edit my own user profile
+Story: As a general user, I want to create and edit my user profile so that I can share information about myself with other users
 
 ***
 
 ## Renter
 
-### Epic: Searching for a peaceful place to live
+### Epic: As a renter, I want to search for a peaceful place to live so I can improve my well-being.
 
-Story: Enter desired noise level 
+Story: As a renter, I want to search for my desired noise level so that I can eliminate neighborhoods that are too noisy.
 
-Story: Enter desired zip code/neighborhood
+Story: As a renter I want to search for my desired zip code/neighborhood, so that I can focus on neighborhoods I am already interested in renting in.
 
-Story: Enter intended date range of lease
+Story: As a renter I want to search by the intended date range of lease, so that I can find leases relevant to my projected moving dates.
 
-Story: Enter income/budget
+Story: As a renter I want to search by income/budget, so that I can find relevant leases to my budget.
 
-Story: Browse search results in order of most to least peaceful within a certain radius of the desired zip code
+Story: As a renter I want to browse search results in order of most to least peaceful within a certain radius of the desired zip code, so that I can more quickly find peaceful areas to rent.
 
-Story: Each neighborhood/zip displays the overall SerenityScore, and individual components (noise level, wildlife density, no. of parks properties, construction within the area)
+Story: As a renter I want to see the overall SerenityScore of each neighborhood/zipcode, and individual components (noise level, wildlife density, no. of parks properties, construction within the area) so that I can compare the serene aspects of different neighborhoods.
 
-### Epic: Ask questions about living in certain areas in NYC
+### Epic: As a renter I want to ask questions about living in certain areas in NYC
 
-Story: Register and create a user account
+Story: As a renter I want to navigate to a forum specific to my desired zip code/neighborhood(s) so that I can view relevant user-generated content/info about those neighborhoods.
 
-Story: Navigate to a forum specific to their desired zip code/neighborhood(s)
+Story: As a renter I want to post questions/discussions within the forum(s) so that they may be answered by other users that may have relevant experiences/input.
 
-Story: Post questions within the forum(s)
+Story: As a renter I want to read, "Like," and respond to answers that other users post so that I can contribute to the discussion.
 
-Story: Read, "Like," and respond to answers that other users post
+### Epic: As a renter I want to leave a rating on a zip code/neighborhood's serenity so that other users can benefit from my personal experiences.
 
-### Epic: Leave a rating on a zipcode/neighborhood's serenity
+Story: As a renter I want to input a rating (number) indicating what I believe the serenity score should be, so that other users may benefit from my personal experience.
 
-Story: Login or register as a user
+Story: As a renter I want to see the average rating of users’ reviews so that I can easily see the “average” experiences of users in a neighborhood.
 
-Story: Navigate to a zip code/neighborhood's dedicated page 
-
-Story: Input a rating (number) indicating what they believe the serenity score should be
-
-Story: The inputted rating is averaged with other users' inputs
-
-Story: The SerenityScore's user rating is updated to display this new average
+Story: As a renter I want my input to be incorporated into the SerenityScore, so that my experience can affect the decisions of other users.
 
 ***
 
@@ -66,69 +60,62 @@ She uses SerenitySearch to search for apartments which will likely be relatively
 ***
 
 ## Realtor
-### Epic: Finding the SerenityScore of their listings
+### Epic: As a realtor I want to find the SerenityScore of my listings so that I can see how serene my listings are perceived by other users.
 
-Story: Enter a zip code/neighborhood
+Story: As a realtor I want to search by zip code/neighborhood to get information about neighborhoods I have listings in.
 
-Story: Receive a single SerenityScore which corresponds to the score of their listing
+Story: As a realtor I want to see the SerenityScore of my listing so that I can how serene my listing is, and potentially use it as a selling point.
 
-Story: In addition to the overall SerenityScore, search results also show individual components (noise level, wildlife density, no. of parks properties, construction within the area)
+Story: As a realtor I want to see the individual components (noise level, wildlife density, no. of parks properties, construction within the area) of the SerenityScore, so that I can communicate these aspects to potential buyers/renters.
 
 ***
 
 ## Public Official
 ### Epic: Finding areas within their jurisdiction/NYC with the lowest SerenityScore
 
-Story: Enter the zip codes/neighborhoods within their jurisdiction
+Story: As a public official I want to search the zip codes/neighborhoods within my jurisdiction, so I can quickly see neighborhoods relevant to me.
 
-Story: Browse search results in order of least to most peaceful
+Story: As a public official I want to browse search results in order of least to most peaceful so that I can see which neighborhoods are more or less peaceful in my jurisdiction.
 
-Story: In addition to the overall SerenityScore, search results also show individual components (noise level, wildlife density, no. of parks properties, construction within the area)
+Story: In addition to the overall SerenityScore, search results also show individual components (noise level, wildlife density, no. of parks properties, construction within the area).
 
 ***
 
 ## Leisurely Visitors
 
-### Epic: Searching for a relaxing place to spend a day or afternoon
+### Epic: As a leisurely visitor, I want to browse neighborhoods’ SerenityScores so that I can find a relaxing place to spend a day or afternoon.
 
-Story: Enter desired noise level 
+Story: As a leisurely visitor, I want to search by desired noise level so that I can find quiet neighborhoods to spend time in.
 
-Story: Enter desired zip code/neighborhood
+Story: As a leisurely visitor, I want to search by desired zip code/neighborhood so that I can see the SerenityScore of neighborhoods I am interested in visiting.
 
-Story: Browse search results in order of most to least peaceful within a certain radius of the desired zip code
+Story: As a leisurely visitor, I want to browse search results in order of most to least peaceful within a certain radius of the desired zip code so that I can discover peaceful places to visit that I may not have considered, but are near my interested areas.
 
 Story: In addition to the overall SerenityScore, search results also show individual components (noise level, wildlife density, no. of parks properties, construction within the area)
 
-### Epic: Ask a question about peaceful activities/places to go in NYC
-
-Story: Register and create a user account
-
-Story: Navigate to a forum specific to their desired zip code/neighborhood(s) OR a general forum
-
-Story: Post questions within the forum(s)
-
-Story: Read, "Like," and respond to answers that other users post
+Story: As a leisurely visit, I want to ask a question about peaceful activities/places to go in NYC so that I can get new ideas on things to do.
 
 ***
 
 # Administrator Epics
 
-### Epic: User Authentication
-Users have the option to verify their address for the purpose of leaving trustworthy reviews and authoritative responses to questions within the user forum.
+### Epic: As an Administrator, I want to authenticate users so that I can moderate the content that users post.
 
-Story: Verify a user's address be reviewing their proof of residency (ex. signed lease, utility bill, ID)
+As an administrator I want users to have the option to verify their address for the purpose of leaving trustworthy reviews and authoritative responses to questions within the user forum.
 
-Story: Update user's status/privileges to reflect that they have been verified
+Story: As an administrator I want to verify a user's address be reviewing their proof of residency (ex. signed lease, utility bill, ID) so that their posts can be marked as verified and seen by other users as authentic.
+
+Story: As an administrator I want to update user's status/privileges to reflect that they have been verified.
 
 ### Epic: User Management 
 
-Story: Review posts or images that the users have reported
+Story: As an administrator I want to review posts or images that the users have reported so that I may remove them/moderate them.
 
-Story: Suspend or delete user accounts which have been justifiably reported
+Story: As an administrator I want to suspend or delete user accounts which have been justifiably reported so that problem users/accounts are taken off the platform.
 
-### Epic: Moderate posts
+### Epic: As an administrator I want to moderate posts so that content viewed by users remains appropriate.
 
-Story: Delete questions/answers which the administrator deems inappropriate
+Story: As an administrator I want to delete inappropriate questions/answers so that the forum remains appropriate.
 
 ### Epic: Blog Posts
 

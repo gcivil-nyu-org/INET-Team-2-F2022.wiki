@@ -100,7 +100,7 @@ Story: As a leisurely visit, I want to ask a question about peaceful activities/
 
 # Administrator Epics
 
-### Epic: As an Administrator, I want to authenticate users so that I can moderate the content that users post.
+### Epic: As an Administrator, I want to authenticate users so that I can ensure the content that users post is trustworthy.
 
 As an administrator I want users to have the option to verify their address for the purpose of leaving trustworthy reviews and authoritative responses to questions within the user forum.
 
@@ -118,7 +118,7 @@ Story: As an administrator I want to suspend or delete user accounts which have 
 
 Story: As an administrator I want to delete inappropriate questions/answers so that the forum remains appropriate.
 
-### Epic: Blog Posts
+### Epic: As a user I want to publish blog posts so that I can share my thoughts and experiences with the community.
 
 Story: write and publish blog posts about peaceful living in NYC
 

@@ -21,6 +21,8 @@ Story: As a general user, I want to create and edit my user profile so that I ca
 
 ### Epic: As a renter, I want to search for a peaceful place to live so I can improve my well-being.
 
+Story: As a renter I want to see the overall SerenityScore of each neighborhood/zipcode, and individual components (noise level, wildlife density, no. of parks properties, construction within the area) so that I can compare the serene aspects of different neighborhoods.
+
 Story: As a renter, I want to search for my desired noise level so that I can eliminate neighborhoods that are too noisy.
 
 Story: As a renter I want to search for my desired zip code/neighborhood, so that I can focus on neighborhoods I am already interested in renting in.
@@ -31,7 +33,6 @@ Story: As a renter I want to search by income/budget, so that I can find relevan
 
 Story: As a renter I want to browse search results in order of most to least peaceful within a certain radius of the desired zip code, so that I can more quickly find peaceful areas to rent.
 
-Story: As a renter I want to see the overall SerenityScore of each neighborhood/zipcode, and individual components (noise level, wildlife density, no. of parks properties, construction within the area) so that I can compare the serene aspects of different neighborhoods.
 
 ### Epic: As a renter I want to ask questions about living in certain areas in NYC
 

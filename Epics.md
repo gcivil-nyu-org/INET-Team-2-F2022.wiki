@@ -61,7 +61,7 @@ She uses SerenitySearch to search for apartments which will likely be relatively
 ***
 
 ## Realtor
-### Epic: As a realtor I want to find the SerenityScore of my listings so that I can see how serene my listings are perceived by other users.
+### Epic: As a realtor I want to find the SerenityScore of my listings so that I can better sell a listing
 
 Story: As a realtor I want to search by zip code/neighborhood to get information about neighborhoods I have listings in.
 

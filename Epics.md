@@ -72,7 +72,7 @@ Story: As a realtor I want to see the individual components (noise level, wildli
 ***
 
 ## Public Official
-### Epic: Finding areas within their jurisdiction/NYC with the lowest SerenityScore
+### Epic: As a public official I want to use the SerenityScore to get better informed on neighborhoods in my jurisdiction
 
 Story: As a public official I want to search the zip codes/neighborhoods within my jurisdiction, so I can quickly see neighborhoods relevant to me.
 

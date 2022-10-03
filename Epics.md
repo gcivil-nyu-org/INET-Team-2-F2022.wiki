@@ -34,7 +34,7 @@ Story: As a renter I want to search by income/budget, so that I can find relevan
 Story: As a renter I want to browse search results in order of most to least peaceful within a certain radius of the desired zip code, so that I can more quickly find peaceful areas to rent.
 
 
-### Epic: As a renter I want to ask questions about living in certain areas in NYC
+### Epic: As a renter I want to ask questions about living in certain areas in NYC so that I better understand areas that I may want to live in.
 
 Story: As a renter I want to navigate to a forum specific to my desired zip code/neighborhood(s) so that I can view relevant user-generated content/info about those neighborhoods.
 

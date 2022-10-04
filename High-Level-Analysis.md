@@ -49,6 +49,10 @@ Story: As a user I want to see the average rating of users’ reviews so that I 
 
 Story: As a user I want my input to be incorporated into the SerenityScore, so that my experience can affect the decisions of other users.
 
+### Epic: As a user I want to publish blog posts so that I can share my thoughts and experiences with the community.
+
+Story: As a user I want to write and publish blog posts about peaceful living in NYC
+
 ***
 
 Frances is in need of a new space to live, but she finds herself in a pickle! She has in the past experienced noisy construction ruining the ambiance and comfort of her home, especially after she transitioned to working from home during COVID-19. She also has found herself increasingly drained and struggles to focus on her work. Her therapist/friends/peers/mentors have recommended that she try taking better care of her mental health. She does not want to spend a ton of money on wellness treatments or exorbitant rent prices!
@@ -78,11 +82,12 @@ Story: As an administrator I want to suspend or delete user accounts which have 
 
 Story: As an administrator I want to delete inappropriate questions/answers so that the forum remains appropriate.
 
-### Epic: As a user I want to publish blog posts so that I can share my thoughts and experiences with the community.
+### Epic: As an administrator I want to moderate blog posts so that content viewed by users remains appropriate.
 
-Story: write and publish blog posts about peaceful living in NYC
+Story: As an administrator I want to review user blog submissions so that I can post those which are approved.
 
-Story: review user blog submissions and post those which are approved
+
+
 
 # User
 Users will interact with SerenitySearch in three primary ways: searching and browsing neighborhoods'/zipcodes' SerenityScores, submitting ratings of neighborhoods'/zipcodes' level of peace, and interacting with one another on a user forum. They also will have the opportunity to submit blog posts to the administrative team for review, and acceptable posts will be published to the SerenitySearch blog alongside blog posts made my administrators themselves. There are several distinct types of user personas, each one having distinct goals and therefore different ways of interacting with SerenitySearch. They are as follows:

@@ -6,7 +6,7 @@
 
 ## All Users
 
-### Epic: Register and Login
+### Epic: As a user I want to Register and Login to an account so that I can interact with the SerenitySearch community with the same identity.
 
 Story: As a general user, I want to register an account with a username, password, and email address, so that I can login and maintain my account details.
 

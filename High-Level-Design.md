@@ -1,17 +1,21 @@
 
 # User Account Management
 
-## User Login
+## Login
 
 <img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/User_login.png" alt="user login" width="600"/>
 
-## User Registration
+## Register User
 
 <img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/User_register.png" alt="user register" width="600"/>
 
-## User Delete
+## Delete User
 
 <img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/User_delete.png" alt="user delete" width="600"/>
+
+# Rate Neighborhood
+
+<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/Neighborhood_rate.png" alt="neighborhood rate" width="600"/>
 
 # MapView
 

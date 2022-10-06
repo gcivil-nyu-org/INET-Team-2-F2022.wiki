@@ -18,7 +18,7 @@ Story: As a user I want to use my email to reset my password in case I forget it
 
 Story: As a user, I want to create and edit my user profile so that I can share information about myself with other users
 
-### Epic: As a user, I want to browse SerenitySearch so that I can find relevant peaceful neighborhoods.
+### Epic: As a user, I want to search and browse SerenitySearch so that I can find relevant peaceful neighborhoods.
 
 Story: As a user I want to see the overall SerenityScore of each neighborhood/zipcode, and individual components (noise level, wildlife density, no. of parks properties, construction within the area) so that I can compare the serene aspects of different neighborhoods.
 

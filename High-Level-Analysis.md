@@ -1,5 +1,5 @@
 # User Context Diagram
-![](https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/Serenity%20Search%20Diagrams%20-%20Context%20Diagram.jpeg)
+![](https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/user-context-diagram.png)
 
 # User Epics
 ***

@@ -80,9 +80,12 @@ Story: As an administrator I want to suspend or delete user accounts which have 
 
 Story: As an administrator I want to delete inappropriate questions/answers so that the forum remains appropriate.
 
-### Epic: As an administrator I want to moderate blog posts so that content viewed by users remains appropriate.
+### Epic: As an administrator I want to moderate forum/blog posts so that content viewed by users remains appropriate.
 
 Story: As an administrator I want to review user blog submissions so that I can post those which are approved.
+
+Story: As an administrator I want to review user forum submissions so that I can edit/delete those that are inappropriate.
+
 
 
 

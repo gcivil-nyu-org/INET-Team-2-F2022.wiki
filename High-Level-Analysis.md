@@ -8,15 +8,15 @@
 
 ### Epic: As a user I want to Register and Login to an account so that I can interact with the SerenitySearch community with the same identity.
 
-Story: As a general user, I want to register an account with a username, password, and email address, so that I can login and maintain my account details.
+Story: As a user, I want to register an account with a username, password, and email address, so that I can login and maintain my account details.
 
-Story: As a general user, I want to have the option to provide proof of address/residency for further verification so that I can contribute as a verified user.
+Story: As a user, I want to have the option to provide proof of address/residency for further verification so that I can contribute as a verified user.
 
-Story: As a general user, I want to login to my account with my chosen username and password
+Story: As a user, I want to login to my account with my chosen username and password
 
-Story: As a general user I want to use my email to reset my password in case I forget it so that I can keep my original account.
+Story: As a user I want to use my email to reset my password in case I forget it so that I can keep my original account.
 
-Story: As a general user, I want to create and edit my user profile so that I can share information about myself with other users
+Story: As a user, I want to create and edit my user profile so that I can share information about myself with other users
 
 ### Epic: As a user, I want to browse SerenitySearch so that I can find relevant peaceful neighborhoods.
 
@@ -33,25 +33,25 @@ Story: As a user I want to search by income/budget, so that I can find relevant 
 Story: As a user I want to browse search results in order of most to least peaceful within a certain radius of the desired zip code, so that I can more quickly find peaceful areas to rent.
 
 
-### Epic: As a user I want to ask questions about living in certain areas in NYC so that I better understand areas that I may want to live in.
+### Epic: As a registered user I want to ask questions about living in certain areas in NYC so that I better understand areas that I may want to live in.
 
-Story: As a user I want to navigate to a forum specific to my desired zip code/neighborhood(s) so that I can view relevant user-generated content/info about those neighborhoods.
+Story: As a registered user I want to navigate to a forum specific to my desired zip code/neighborhood(s) so that I can view relevant user-generated content/info about those neighborhoods.
 
-Story: As a user I want to post questions/discussions within the forum(s) so that they may be answered by other users that may have relevant experiences/input.
+Story: As a registered user I want to post questions/discussions within the forum(s) so that they may be answered by other users that may have relevant experiences/input.
 
-Story: As a user I want to read, "Like," and respond to answers that other users post so that I can contribute to the discussion.
+Story: As a registered user I want to read, "Like," and respond to answers that other users post so that I can contribute to the discussion.
 
-### Epic: As a user I want to leave a rating on a zip code/neighborhood's serenity so that other users can benefit from my personal experiences.
+### Epic: As a registered user I want to leave a rating on a zip code/neighborhood's serenity so that other users can benefit from my personal experiences.
 
-Story: As a user I want to input a rating (number) indicating what I believe the serenity score should be, so that other users may benefit from my personal experience.
+Story: As a registered user I want to input a rating (number) indicating what I believe the serenity score should be, so that other users may benefit from my personal experience.
 
-Story: As a user I want to see the average rating of users’ reviews so that I can easily see the “average” experiences of users in a neighborhood.
+Story: As a registered user I want to see the average rating of users’ reviews so that I can easily see the “average” experiences of users in a neighborhood.
 
-Story: As a user I want my input to be incorporated into the SerenityScore, so that my experience can affect the decisions of other users.
+Story: As a registered user I want my input to be incorporated into the SerenityScore, so that my experience can affect the decisions of other users.
 
-### Epic: As a user I want to publish blog posts so that I can share my thoughts and experiences with the community.
+### Epic: As a registered user I want to publish blog posts so that I can share my thoughts and experiences with the community.
 
-Story: As a user I want to write and publish blog posts about peaceful living in NYC
+Story: As a registered user I want to write and publish blog posts about peaceful living in NYC
 
 ***
 

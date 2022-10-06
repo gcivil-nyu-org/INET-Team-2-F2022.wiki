@@ -1,5 +1,5 @@
 # User Context Diagram
-![serenityscore user context diagram](https://user-images.githubusercontent.com/102495313/193435089-9819ef52-7d85-40ef-8ae0-ed70d0a5230b.png)
+![](https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/Serenity%20Search%20Diagrams%20-%20Context%20Diagram.jpeg)
 
 # User Epics
 ***

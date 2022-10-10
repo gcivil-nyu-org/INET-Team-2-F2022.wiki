@@ -7,7 +7,7 @@
 
 ## Register User
 
-<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/User_register.png" alt="user register" width="600"/>
+<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/Serenity Search Diagrams - Account Registration.png" alt="user register" width="600"/>
 
 ## Delete User
 

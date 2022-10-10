@@ -17,7 +17,7 @@
 
 <img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/Neighborhood_rate.png" alt="neighborhood rate" width="600"/>
 
-# MapView
+# ViewScore
 
 <img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/Map_view.png" alt="map view" width="600"/>
 

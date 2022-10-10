@@ -26,6 +26,11 @@
 
 <img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/SerenityByZip.png" alt="post add" width="600"/>
 
+
+# Zipcode Forum 
+
+<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/ZipcodeForum.png" alt="post add" width="600"/>
+
 # Posts
 
 ## Add Post

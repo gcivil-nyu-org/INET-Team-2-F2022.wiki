@@ -3,7 +3,7 @@
 
 ## Login
 
-<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/User_login.png" alt="user login" width="600"/>
+<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/Serenity Search Diagrams - Login.png" alt="user login" width="600"/>
 
 ## Register User
 

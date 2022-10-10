@@ -27,6 +27,10 @@
 
 <img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/Post_add.png" alt="post add" width="600"/>
 
+## Serenity By Zipcode
+
+<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/SerenityByZip.png" alt="post add" width="600"/>
+
 ## Update/Delete Post
 
 <img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/Post_update_delete.png" alt="post update delete" width="600"/>

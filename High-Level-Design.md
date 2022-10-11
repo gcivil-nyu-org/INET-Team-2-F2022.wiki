@@ -3,45 +3,45 @@
 
 ## Login
 
-<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/Serenity Search Diagrams - Login.png" alt="user login" width="600"/>
+<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/login.png" alt="user login" width="600"/>
 
 ## Register User
 
-<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/Serenity Search Diagrams - Account Registration.png" alt="user register" width="600"/>
+<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/register.png" alt="user register" width="600"/>
 
 ## Delete User
 
 <img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/User_delete.png" alt="user delete" width="600"/>
 
-# Rate Neighborhood
+<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/admin_delete.png" alt="admin delete" width="600"/>
 
-<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/Neighborhood_rate.png" alt="neighborhood rate" width="600"/>
+# View Neighborhood
 
-# ViewScore
+## Rate Neighborhood
 
-<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/Map_view.png" alt="map view" width="600"/>
+<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/add_rating.png" alt="neighborhood rate" width="600"/>
+
+## ViewScore
+
+<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/view_score.png" alt="view score" width="600"/>
 
 
-# Serenity By Zipcode
+# Forum
 
-<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/SerenityByZip.png" alt="post add" width="600"/>
+## Forum Navigation 
 
-
-# Zipcode Forum 
-
-<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/ZipcodeForum.png" alt="post add" width="600"/>
-
-# Posts
+<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/forum_navigation.png" alt="forum navigation" width="600"/>
 
 ## Add Post
 
-<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/Post_add.png" alt="post add" width="600"/>
-
+<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/add_post.png" alt="post add" width="600"/>
 
 ## Update/Delete Post
 
-<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/Post_update_delete.png" alt="post update delete" width="600"/>
+<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/user_edit_post.png" alt="user edit post" width="600"/>
+
+<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/admin_delete_post.png" alt="admin delete post" width="600"/>
 
 ## Upvote Post & Undo/Cancel Upvote
 
-<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/Post_upvote_cancel.png" alt="post upvote cancel" width="600"/>
+<img src="https://github.com/gcivil-nyu-org/INET-Team-2-F2022/blob/develop/imgs/upvote.png" alt="upvote" width="600"/>

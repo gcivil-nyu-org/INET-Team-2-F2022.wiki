@@ -1,5 +1,3 @@
-# User Journeys
-
 ## Unlogged in Features
 * Click on the map to view a zip code’s SerenityScore
 * Search for a zip code’s SerenityScore in New York City

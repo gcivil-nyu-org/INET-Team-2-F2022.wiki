@@ -1,6 +1,7 @@
 ## Unlogged in Features
 * Click on the map to view a zip code’s SerenityScore
 * Search for a zip code’s SerenityScore in New York City
+* Removing factors from the donut chart of Serenity Factors on search results page
 
 ## Logged in Features
 * Log in to one of the test accounts

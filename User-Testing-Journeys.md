@@ -1,3 +1,5 @@
+http://se-proj-main-env.eba-ntcgmzp3.us-west-2.elasticbeanstalk.com/
+
 ## Unlogged in Features
 * Click on the map to view a zip code’s SerenityScore
 * Search for a zip code’s SerenityScore in New York City
